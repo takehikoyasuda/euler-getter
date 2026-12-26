@@ -9,6 +9,13 @@ Players take turns claiming cells on a surface. Since both players move alternat
 - English version: https://takehikoyasuda.github.io/euler-getter/
 - Japanese version: https://takehikoyasuda.github.io/euler-getter/jp/
 
+## Video
+
+<a href="https://youtu.be/sxG4zjmDVUY"><img src="https://i.ytimg.com/vi/sxG4zjmDVUY/maxresdefault.jpg" alt="Introducing Euler Getter, a Topology Board Game" width="480"></a>
+
+- English: [Introducing Euler Getter, a Topology Board Game](https://youtu.be/sxG4zjmDVUY)
+- Japanese: [ゲーム「オイラーゲッター」の紹介](https://youtu.be/5s6o7UsER_s)
+
 ## About the game
 
 Euler Getter is played on the projective plane.
